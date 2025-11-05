@@ -1,0 +1,10 @@
+<!--?xml version="1.0" standalone="no"?-->
+              <svg id="sw-js-blob-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" version="1.1">
+                    <defs> 
+                        <linearGradient id="sw-gradient" x1="0" x2="1" y1="1" y2="0">
+                            <stop id="stop1" stop-color="rgba(214.6, 254.316, 255, 1)" offset="0%"></stop>
+                            <stop id="stop2" stop-color="rgba(230.702, 225.266, 216.294, 1)" offset="100%"></stop>
+                        </linearGradient>
+                    </defs>
+                <path fill="url(#sw-gradient)" d="M22.5,-38C28.9,-35.4,33.4,-28.7,35.4,-21.6C37.4,-14.6,36.9,-7.3,35.2,-1C33.5,5.4,30.7,10.7,27.1,15C23.5,19.3,19.1,22.4,14.5,26.2C9.8,30,4.9,34.4,-0.6,35.5C-6.1,36.5,-12.2,34.2,-17.9,31C-23.6,27.7,-28.8,23.7,-32.4,18.4C-36,13.1,-38.1,6.6,-37.3,0.4C-36.5,-5.7,-33,-11.3,-30.3,-18.3C-27.6,-25.2,-25.9,-33.5,-21,-36.9C-16.1,-40.4,-8,-39,0,-39.1C8.1,-39.1,16.2,-40.6,22.5,-38Z" width="100%" height="100%" transform="translate(50 50)" stroke-width="0" style="transition: 0.3s;" stroke="url(#sw-gradient)"></path>
+              </svg>
